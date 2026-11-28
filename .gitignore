@@ -1,0 +1,4 @@
+# Nunca subir secretos ni la base de datos de pruebas
+.env
+notas.db
+node_modules/
